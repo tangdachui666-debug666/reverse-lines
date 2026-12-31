@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // Reverse line order byte-for-byte. LF is the only line separator;
-// every other byte stays inside its line untouched.
+// every other byte stays inside its line untouched, including CR and BOM.
 function flip(data: Buffer): Buffer {
   if (data.length === 0) return data;
   const starts = [0];
