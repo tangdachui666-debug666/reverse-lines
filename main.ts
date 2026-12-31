@@ -1,7 +1,8 @@
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// Reverse the lines of a text file, byte for byte.
+// Reverse the lines of a text file, byte for byte, preserving every
+// non-LF byte exactly as it appeared in its original line.
 // Grader mode (no argument): read the only file in /input (<id>.in),
 // write /output/<id>.out. CLI mode: node main.ts <path> writes to stdout.
 // Only LF (0x0A) ends a line; CR and every other byte belong to their line.
